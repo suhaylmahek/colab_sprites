@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Envs
+.venv/
+venv/
+.env
+
+# Model checkpoints
+*.pth
+*.pt
+
+# Throwaway scratch files
+_*.py
+one_per_class.png
+
+# OS
+.DS_Store
